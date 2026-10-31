@@ -7,7 +7,7 @@ The program does two things:
 1. **Copies a YouTube playlist to Spotify** and keeps it up to date: music tracks, **podcast episodes** and **podcast clips** (tracing them back to the full episode).
 2. **Lets you switch between the two platforms at the same minute**: watching a podcast on YouTube on your PC? One double-click and you keep listening on Spotify, on your phone, from the same spot. And the other way round.
 
-> Messages printed by the program are in Italian; this wiki explains them in English.
+> Program messages are available in English and Italian: set `LINGUA=en` in `.env` (see [[Installation|Installation]]). Examples in this wiki use English.
 
 ## At a glance
 

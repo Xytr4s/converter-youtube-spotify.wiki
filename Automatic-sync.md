@@ -22,14 +22,14 @@ Each run is recorded in **`sync.log`**:
 ```
 === 2026-10-31 15:16 ===
   OK  ...
-  ??  ...  (clip, non trovato)
-Fatto: 1 elementi aggiunti alla playlist Spotify.
+  ??  ...  (clip, not found)
+Done: 1 items added to the Spotify playlist.
 ```
-(*"Done: 1 item added to the Spotify playlist"*.) Past 1 MB it's renamed `sync.old.log` and a new one starts.
+Past 1 MB it's renamed `sync.old.log` and a new one starts.
 
 ## Notifications
 
-When a **new** video isn't found, a Windows notification appears (*"2 video non trovati su Spotify"* — 2 videos not found on Spotify — with the titles). Each video is notified **only once**, not on every run.
+When a **new** video isn't found, a Windows notification appears (*"2 videos not found on Spotify"*, with the titles). Each video is notified **only once**, not on every run.
 
 If you don't see notifications on screen:
 - check the **Action Center** (Win + A): they arrive as *Windows PowerShell*;

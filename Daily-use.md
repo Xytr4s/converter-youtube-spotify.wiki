@@ -9,10 +9,10 @@ For each video you'll see:
   OK  Artist - Song (Official Video)
       -> Artist - Song
   OK  Podcast Name #141 - Guest
-      -> [episodio] #141 Guest - Title on Spotify
-  ??  Some video title  (clip, non trovato)
+      -> [episode] #141 Guest - Title on Spotify
+  ??  Some video title  (clip, not found)
 ```
-`OK` = matched, `??` = not found (*non trovato*). Each sync only adds what's new and **retries** items not found previously (they may have reached Spotify in the meantime).
+`OK` = matched, `??` = not found. Each sync only adds what's new and **retries** items not found previously (they may have reached Spotify in the meantime).
 
 ## ▶️ From YouTube to Spotify — `riprendi.bat`
 
@@ -31,7 +31,7 @@ Double-click **`torna.bat`**: Spotify pauses and the matching YouTube video open
 ```
 python converter.py mancanti
 ```
-Lists videos with no match, with link and type (*musica* = music / *episodio* = episode / *clip*). To match them by hand: [[Manual matching|Manual-matching]].
+Lists videos with no match, with link and type (music / episode / clip). To match them by hand: [[Manual matching|Manual-matching]].
 
 ## Timing accuracy
 

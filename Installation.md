@@ -51,9 +51,10 @@ SPOTIFY_REDIRECT_URI=http://127.0.0.1:8888/callback
 SPOTIFY_PLAYLIST_NAME=From YouTube
 SPOTIFY_MARKET=US
 DURATA_MIN_EPISODIO_MIN=20
+LINGUA=en
 ```
 
-No quotes and no spaces after `=`. `SPOTIFY_MARKET` is your account's country code. `DURATA_MIN_EPISODIO_MIN` is the minimum length (minutes) for a non-music video to count as a full episode.
+No quotes and no spaces after `=`. `SPOTIFY_MARKET` is your account's country code. `DURATA_MIN_EPISODIO_MIN` is the minimum length (minutes) for a non-music video to count as a full episode. `LINGUA` sets the message language: `en` (English) or `it` (Italian, the default).
 
 **Never share this file**: it holds your keys (it's already excluded from git).
 

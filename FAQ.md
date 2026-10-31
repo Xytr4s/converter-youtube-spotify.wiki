@@ -1,12 +1,12 @@
 # FAQ
 
-**"Errore YouTube (400): Invalid Value".**
+**"YouTube error (400): Invalid Value".**
 The playlist link isn't valid: most likely it's a queue or temporary list (`list=TL…`) or it contains two `list=`. Save the list as a real playlist and use the `…/playlist?list=PL…` link. See [[Installation|Installation]].
 
-**"Errore YouTube (403/404)".**
+**"YouTube error (403/404)".**
 The playlist is private: make it *Unlisted*. Or the YouTube API isn't enabled in your Google project.
 
-**"Nessun dispositivo Spotify trovato" (no Spotify device found).**
+**"No Spotify device found".**
 Open Spotify (PC or phone) and try again. If it's open but idle, play and pause any track.
 
 **`riprendi` fails with "Premium required".**
