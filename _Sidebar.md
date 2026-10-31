@@ -1,11 +1,11 @@
-### 🎧 Converter YouTube → Spotify
+### 🎧 YouTube → Spotify Converter
 
 - [[Home|Home]]
-- [[Installazione|Installazione]]
-- [[Uso quotidiano|Uso-quotidiano]]
-- [[Podcast e clip|Podcast-e-clip]]
-- [[Abbinamenti manuali|Abbinamenti-manuali]]
-- [[Sync automatico|Sync-automatico]]
-- [[Domande frequenti|Domande-frequenti]]
+- [[Installation|Installation]]
+- [[Daily use|Daily-use]]
+- [[Podcasts and clips|Podcasts-and-clips]]
+- [[Manual matching|Manual-matching]]
+- [[Automatic sync|Automatic-sync]]
+- [[FAQ|FAQ]]
 
-[📂 Codice sorgente](https://github.com/Xytr4s/converter-youtube-spotify)
+[📂 Source code](https://github.com/Xytr4s/converter-youtube-spotify)

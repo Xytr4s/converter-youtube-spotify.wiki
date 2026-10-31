@@ -1,32 +1,34 @@
-# 🎧 Converter YouTube → Spotify
+# 🎧 YouTube → Spotify Converter
 
-Benvenuto nella wiki del **Converter YouTube → Spotify**.
+Welcome to the **YouTube → Spotify Converter** wiki.
 
-Il programma fa due cose:
+The program does two things:
 
-1. **Copia una playlist YouTube su Spotify** e la tiene aggiornata: brani musicali, **episodi di podcast** e **clip di podcast** (risalendo all'episodio intero).
-2. **Ti fa passare da una piattaforma all'altra allo stesso minuto**: stai guardando un podcast su YouTube al PC? Un doppio clic e continui ad ascoltarlo su Spotify, dal telefono, dallo stesso punto. E viceversa.
+1. **Copies a YouTube playlist to Spotify** and keeps it up to date: music tracks, **podcast episodes** and **podcast clips** (tracing them back to the full episode).
+2. **Lets you switch between the two platforms at the same minute**: watching a podcast on YouTube on your PC? One double-click and you keep listening on Spotify, on your phone, from the same spot. And the other way round.
 
-## In breve
+> Messages printed by the program are in Italian; this wiki explains them in English.
+
+## At a glance
 
 | | |
 |---|---|
-| 🔄 `sync.bat` | Porta su Spotify i nuovi video della playlist YouTube |
-| ▶️ `riprendi.bat` | Da YouTube a Spotify, stesso minuto |
-| ⏪ `torna.bat` | Da Spotify a YouTube, stesso minuto |
-| ⏰ Sync automatico | Ogni ora, in silenzio, con notifica se qualcosa non viene trovato |
+| 🔄 `sync.bat` | Brings new videos from the YouTube playlist to Spotify |
+| ▶️ `riprendi.bat` *(resume)* | From YouTube to Spotify, same minute |
+| ⏪ `torna.bat` *(go back)* | From Spotify to YouTube, same minute |
+| ⏰ Automatic sync | Every hour, silently, with a notification if something isn't found |
 
-## Pagine della wiki
+## Wiki pages
 
-1. [[Installazione e chiavi API|Installazione]]
-2. [[Uso quotidiano|Uso-quotidiano]]
-3. [[Podcast e clip|Podcast-e-clip]]
-4. [[Abbinamenti manuali (collega)|Abbinamenti-manuali]]
-5. [[Sync automatico e notifiche|Sync-automatico]]
-6. [[Domande frequenti|Domande-frequenti]]
+1. [[Installation and API keys|Installation]]
+2. [[Daily use|Daily-use]]
+3. [[Podcasts and clips|Podcasts-and-clips]]
+4. [[Manual matching (collega)|Manual-matching]]
+5. [[Automatic sync and notifications|Automatic-sync]]
+6. [[FAQ|FAQ]]
 
-## Requisiti
+## Requirements
 
-- Windows con Python 3.10+
-- Una playlist YouTube **pubblica** o **non in elenco**
-- Account Spotify (per avviare la riproduzione con `riprendi`/`torna` serve **Premium**)
+- Windows with Python 3.10+
+- A **public** or **unlisted** YouTube playlist
+- A Spotify account (starting playback with `riprendi`/`torna` requires **Premium**)
